@@ -1,0 +1,14 @@
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.AssemblyInfoInputs.cache
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.AssemblyInfo.cs
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.csproj.CoreCompileInputs.cache
+C:\Users\b\Desktop\Abstract Classes and Methods\bin\Debug\net9.0\Abstract Classes and Methods.exe
+C:\Users\b\Desktop\Abstract Classes and Methods\bin\Debug\net9.0\Abstract Classes and Methods.deps.json
+C:\Users\b\Desktop\Abstract Classes and Methods\bin\Debug\net9.0\Abstract Classes and Methods.runtimeconfig.json
+C:\Users\b\Desktop\Abstract Classes and Methods\bin\Debug\net9.0\Abstract Classes and Methods.dll
+C:\Users\b\Desktop\Abstract Classes and Methods\bin\Debug\net9.0\Abstract Classes and Methods.pdb
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.dll
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\refint\Abstract Classes and Methods.dll
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.pdb
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\Abstract Classes and Methods.genruntimeconfig.cache
+C:\Users\b\Desktop\Abstract Classes and Methods\obj\Debug\net9.0\ref\Abstract Classes and Methods.dll
